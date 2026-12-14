@@ -1,4 +1,4 @@
-# What's good? This is Divya
+# What's good?
 
 Computer Science student exploring how things work, figuring things out, and learning new stuff along the way. 
 
@@ -18,8 +18,10 @@ Look around to find out how I get back up.
 ### Find me elsewhere
 - [LinkedIn](https://www.linkedin.com/in/divya-balaji-a2774a374/)
 
-Coping and coding to do better and feel better. Let me crawl before I walk ._.
+Coping and coding to do better and feel better. 
+Let me crawl before I walk.
 
+Divya
 
 
 <!--
