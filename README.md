@@ -18,7 +18,8 @@ Look around to find out how I get back up.
 ### Find me elsewhere
 - [LinkedIn](https://www.linkedin.com/in/divya-balaji-a2774a374/)
 
-Coping and coding to do better and feel better. 
+Coping and coding to do better and feel better.\n
+
 Let me crawl before I walk.
 
 Divya
